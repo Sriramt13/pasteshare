@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 
 const BASE_URL =
-    process.env.TEST_BASE_URL || "http://localhost:5000";
+    process.env.TEST_BASE_URL || "https://pasteshare-chi.vercel.app";
 
 let passed = 0;
 let failed = 0;
